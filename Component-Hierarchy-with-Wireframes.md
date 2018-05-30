@@ -32,7 +32,7 @@ PROFILE
  * Follower#show
  * Following#show
 
-https://s33.postimg.cc/fvqii3khr/Follows.jpg
+![](https://s33.postimg.cc/fvqii3khr/Follows.jpg)
 
 
 
