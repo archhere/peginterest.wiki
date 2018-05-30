@@ -11,11 +11,12 @@ App
    * Footer
 
 HOME PAGE
+
 ![](https://s33.postimg.cc/let1zaey7/Home_Page.jpg)
 
-PROFILE
+PROFILE PAGE
 
-![](https://s33.postimg.cc/cc4ks2zpr/Profile_page.jpg)
+![](https://s33.postimg.cc/4eer4gegv/Profile_page.jpg)
 
 **BOARDS**
 * Boards container
@@ -25,14 +26,14 @@ PROFILE
  * Pegs#show
  * Pegs#create
 
-![](https://s33.postimg.cc/l75f2ow8v/Pegs.jpg)
+![](https://s33.postimg.cc/qrmhqr7jj/Pegs.jpg)
 
 **FOLLOWS**
  * Follows Container
  * Follower#show
  * Following#show
 
-![](https://s33.postimg.cc/fvqii3khr/Follows.jpg)
+![](https://s33.postimg.cc/c8fcpdwf3/Follows.jpg)
 
 
 
