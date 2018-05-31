@@ -18,7 +18,7 @@ description	string                 not null
 title	        string	               not null
 
 
-**Pins**
+**Pegs**
 
 Column name	Data type	       Details
 id	        integer	               not null primary key
