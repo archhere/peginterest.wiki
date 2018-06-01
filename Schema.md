@@ -16,5 +16,22 @@
 | follower_id  | integer  | not null, foreign key (references user)  |
 | followee_id  | integer  | not null, foreign key (references user)  |
 
-	
-		
+## PEGS Table
+
+| Column        | Data Type     | Details       |  
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| url  | string  | not null  |
+| title  | string  | not null  |
+| description  | string  | null  |	
+| author_id  | integer  | not null,foreign key, references(user)  |
+| board_id  | integer  | not null,foreign key, references(board)  |		
+
+## BOARDS Table
+
+| Column        | Data Type     | Details       |  
+| ------------- | ------------- | ------------- |
+| id  | integer  | not null, primary key  |
+| title  | string  | not null  |
+| description  | string  | null  |
+| author_id  | integer  | not null,foreign key, references(user)  |	
