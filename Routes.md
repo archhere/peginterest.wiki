@@ -22,7 +22,7 @@
 
 
 
-*** Backend Routes**
+***** Backend Routes****
 
 1. USERS
  * GET /api/users - returns the user information for the User Search feature
