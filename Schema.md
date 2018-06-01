@@ -1,1 +1,10 @@
-![](https://s33.postimg.cc/qv74fuixb/Untitled_spreadsheet_-_Sheet1_1.jpg)
+**USERS TABLE**
+
+| Column        | Data Type     | Details       |  
+| ------------- | ------------- | ------------- |
+user id | integer | not null, unique true
+description | string | 
+
+id | integer | not null, primary key
+description | string | 
+
