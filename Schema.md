@@ -9,7 +9,7 @@
 | password_digest  | string  | not null  |
 | session_token  | string  | not null  |	, 
 
-**Join table for followers and followed**
+## Join table for followers and followed
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
