@@ -1,47 +1,46 @@
-Frontend Routes 
+**Frontend Routes** 
 
-GENERAL
-/login
-/signup
-/feed - pins feed, homepage
+*** GENERAL**
+ * /login
+ * /signup
+ * /feed - pins feed, homepage
 
-USER
-/users/:userId - user profile
-/users/:userId - user profile
+* USER
+ * /users/:userId - user profile
+ * /users/:userId - user profile
 
-PEGS
-/pegs/new - create a peg
-/pegs/:pegId - peg show
-/pegs/:pegId/edit - edit/update a peg
+* PEGS
+ * /pegs/new - create a peg
+ * /pegs/:pegId - peg show
+ * /pegs/:pegId/edit - edit/update a peg
 
-BOARD
+* BOARD
 
-/boards/new - create a board
-/boards/:boardId - board show
-/boards/:boardId/edit - edit/update a board
+ * /boards/new - create a board
+ * /boards/:boardId - board show
+ * /boards/:boardId/edit - edit/update a board
 
 
 
-Backend Routes
-API Endpoints
+* Backend Routes
 
-users
-GET /api/users - returns the user information for the User Search feature
-POST /api/users - sign up
-GET /api/users/:id - returns user information for single user
+* USERS
+ * GET /api/users - returns the user information for the User Search feature
+ * POST /api/users - sign up
+ * GET /api/users/:id - returns user information for single user 
 
-pegs
-GET /api/pegs - returns all pegs 
-GET /api/pegs/:id - returns a peg
-POST /api/pegs - creates a peg
-PATCH /api/pegs/:id - edit a peg
-DELETE /api/pegs/:id - remove a peg
+* PEGS
+ * GET /api/pegs - returns all pegs 
+ * GET /api/pegs/:id - returns a peg
+ * POST /api/pegs - creates a peg
+ * PATCH /api/pegs/:id - edit a peg
+ * DELETE /api/pegs/:id - remove a peg
 
-boards
-GET /api/boards - returns all boards 
-GET /api/boards/:id - returns a board
-POST /api/board - creates a board
-PATCH /api/boards/:id - edit a board
-DELETE /api/boards/:id - remove a board
+* BOARDS
+ * GET /api/boards - returns all boards 
+ * GET /api/boards/:id - returns a board
+ * POST /api/board - creates a board
+ * PATCH /api/boards/:id - edit a board
+ * DELETE /api/boards/:id - remove a board
 
 
