@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     boards: {
@@ -13,7 +14,7 @@
         id: 2,
         author_id: 11,
         title: "Breathtaking spots in Australia"
-        Description: "Take a look at some of these places in Australia.""
+        Description: "Take a look at some of these places in Australia."
       },
       3: {
         id: 3,
@@ -91,3 +92,4 @@
   },
   session: { id: 57 }
 }
+```
