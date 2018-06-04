@@ -1,45 +1,37 @@
-App
+# Peginterest Component Hierarchy
+
+## General
+
+### * App
  * NavBar
-   * Search bar
-   * MainPage Components: (all other Components are rendered inside here)
-     * User Profile
-       * Sign Up
-       * login
-         * Session Form Container 
-           * Session
-           * SessionForm
-   * Footer
+   * Logo
+   * search bar
+   * Home Button
+   * Explore Button 
+ * MainPage 
+   * pegs feed
 
-HOME PAGE
+### * Session Form
+ * SessionFormContainer
+   * SessionForm
 
-![](https://s33.postimg.cc/let1zaey7/Home_Page.jpg)
+### * Dashboard / Profile
+ * User id/email address/password
+ * links to followers/following
+ * boards/pegs
 
-PROFILE PAGE
+### * Boards
+ * Boards container
 
-![](https://s33.postimg.cc/4eer4gegv/Profile_page.jpg)
+### * Pegs
+ * Pegs feed 
 
-**BOARDS**
-* Boards container
+### * Followers
+ * Users who are following current user
 
-**PEGS**
- * Pegs Container + Pegs
- * Pegs#show
- * Pegs#create
+### * Following
+ * Boards that the current user is following
 
-PEGS PAGE
+Wireframes
 
-![](https://s33.postimg.cc/qrmhqr7jj/Pegs.jpg)
-
-**FOLLOWS**
- * Follows Container
- * Follower#show
- * Following#show
-
-FOLLOWS PAGE
-
-![](https://s33.postimg.cc/c8fcpdwf3/Follows.jpg)
-
-
-
-
-
+![](https://s33.postimg.cc/jrdpcyw3z/wireframe_final.jpg)
