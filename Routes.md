@@ -2,7 +2,7 @@
 
 ## HTML
 
- * GET / StaticPagesController#root
+ * `GET / StaticPagesController#root`
 
 **Frontend Routes** 
 
