@@ -17,10 +17,11 @@
 * Users can view boards and/or pegs
 
 ### 5.Follows (1 day)
-List of boards/pegs/users that the current user is following
-Count of number of followers
+* List of boards/pegs/users that the current user is following
+* Count of number of user's followers (people who are following the user)
 
 ### 6. Discover feed on home page (1 day)
+* Users have a private dashboard of all the  pegs posted recently 
 
 ### 7. A production README (0.5 days)
 
