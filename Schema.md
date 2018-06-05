@@ -32,7 +32,7 @@
 | id  | integer  | not null, primary key  |
 | url  | string  | not null  |
 | title  | string  | not null  |
-| description  | string  | null  |	
+| description  | text  | null  |	
 | author_id  | integer  | not null,foreign key, references(user)  |
 | board_id  | integer  | not null,foreign key, references(board)  |		
 
@@ -46,7 +46,7 @@
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
 | title  | string  | not null  |
-| description  | string  | null  |
+| description  | text  | null  |
 | author_id  | integer  | not null,foreign key, references(user)  |	
 
 * index on author_id
