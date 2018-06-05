@@ -12,9 +12,10 @@
 * Users followers and followees
 
 ### 4. Boards and Pegs (2 days)
-* Users can create boards and/or pegs
-* Users can update boards and/or pegs
-* Users can view boards and/or pegs
+* Users can create boards and pegs
+* Users can update boards and pegs
+* Users can view boards and pegs
+* Users can delete boards and pegs
 
 ### 5.Follows (1 day)
 * List of boards/pegs/users that the current user is following
