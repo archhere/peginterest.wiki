@@ -4,81 +4,128 @@
     boards: {
       1: {
         id: 1,
-        author_id: 11,
-        title: "Beautiful places in Asia"
-        Description: "Some of the truly spectacular places in Asia"
+        author_id: 25,
+        title: "Gandalf's wise board"
+        Description: "How to survive in Rohan if you have a ring"
         // author_id links this to user table
         
       },
       2: {
         id: 2,
         author_id: 11,
-        title: "Breathtaking spots in Australia"
-        Description: "Take a look at some of these places in Australia."
+        title: "Learning Elvish"
+        Description: "Tips and tricks to talk to elves"
       },
       3: {
         id: 3,
-        author_id: 11,
-        title: "Must visit places in Europe"
-        Description: "These places are truly other-worldly"
+        author_id: 23,
+        title: "Avoiding Sauron"
+        Description: "Hiding from Sauron indefinetely"
       }
     },
     
     users: {
       11: {
         id: 11,
+        firstname: "frodo",
+        lastname: "baggins",
         username: "frodo",
         email: "frodobaggins@aol.com"
         image_url: "http://someurl"
-        follower: ["sam gangee","the ring wraiths","Gollum"]
-        followed: ["Gandalf's wise board","Reasons not to wear the ring"]
-      }
+      },
       23: {
         id: 23,
+        firstname: "bilbo"
+        lastname: "baggins"
         username: "bilbo",
         email: "bilbobaggins@aol.com",
         image_url: "http://someurl",
-        follower: ["Frodo Baggins","Gollum"],
-        followed: ["Gallidril's elvish secrets","Secrets of living forever without becoming a wraith"]
       },
       25: {
         id: 25,
+        firstname: "gandalf"
+        lastname: "the gray"
         username: "gandalf",
         email: "gandalf@gmail.com",
         image_url: "http://someurl",
-        follower: ["Frodo Baggins","Bilbo Baggins","Sam Gangee"],
-        followed: ["How to defeat Sauron"]
       },
       57: {
         id: 57,
+        firstname: "saruman",
+        lastname: "the white"
         username: "sarumanthewhite",
         email: "saruman@aol.com"
         image_url: "http://someurl"
-        follower: ["Trolls"],
-        followed: ["How to to steal the ring from Frodo"]
       }
     }
 
+  userfollows: {
+      1: {
+        id: 1,
+        follower_id: 11,
+        board_id: 2
+      },
+      2: {
+        id: 2,
+        follower_id: 22,
+        board_id: 1
+      },
+      3: {
+        id: 3,
+        follower_id: 25,
+        board_id: 4
+      },
+      4: {
+        id: 4,
+        follower: 11,
+        board_id: 3
+      }
+    }
+   
+   followers: {
+      1: {
+        id: 1,
+        follower_id: 11,
+        user_id: 2
+      },
+      2: {
+        id: 2,
+        follower_id: 22,
+        user_id: 1
+      },
+      3: {
+        id: 3,
+        follower_id: 25,
+        user_id: 4
+      },
+      4: {
+        id: 4,
+        follower: 11,
+        user_id: 3
+      }
+    }
+
+
     pegs: {
       1: {
-      id: 1,
-      title: "How to steal the ring from Frodo"
-      description: "Making evil plans to destroy Frodo, steal his ring and rule the world"
-      author_id: 57
+        id: 1,
+        title: "How to steal the ring from Frodo"
+        description: "Making evil plans to destroy Frodo, steal his ring and rule the world"
+        author_id: 57
       }
 
       2: {
-      id: 1,
-      title: "Best places in middle earth"
-      description: "Visiting middle earth and all the places there"
-      author_id: 3
+        id: 1,
+        title: "Best places in middle earth"
+        description: "Visiting middle earth and all the places there"
+        author_id: 3
       }
 
       3: {
-      id: 1,
-      title: "Trip to crack of doom"
-      description: "Travelling to crack of doom to destroy the ring."
-      author_id: 5
+        id: 1,
+        title: "Trip to crack of doom"
+        description: "Travelling to crack of doom to destroy the ring."
+        author_id: 5
       }
     }
     
