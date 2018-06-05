@@ -18,6 +18,7 @@
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
+| id  | integer  | not null primary key |
 | follower_id  | integer  | not null, foreign key |
 | followee_id  | integer  | not null, foreign key |
 
