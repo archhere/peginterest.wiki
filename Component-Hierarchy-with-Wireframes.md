@@ -1,24 +1,23 @@
 # Peginterest Component Hierarchy
 
-## General
+## Functional Component Hierarchy
 
-### * App
- * NavBar
-   * Logo
-   * search bar
-   * Home Button
-   * Explore Button 
- * MainPage 
-   * pegs feed
+* Root
+  * App
+    * NavBar
+    * Main Page
+   
+## NavBar
+   * NavBar
+     * Components:
+       * SessionButtonsContainer + SessionButtons
+         * State: session
 
-### * Session Form
- * SessionFormContainer
-   * SessionForm
+## Session
+  * SessionFormContainer + SessionForm
+    * Route: /#/login and /#/signup
+    * State: errors.login
 
-### * Dashboard / Profile
- * User id/email address/password
- * links to followers/following
- * boards/pegs
 
 ### * Boards
  * Boards container
