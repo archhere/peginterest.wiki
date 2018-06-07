@@ -31,7 +31,7 @@
       * Route: `/#/pegs/:pegId`
       * State: `pegs[:id]`
 
-![](https://s33.postimg.cc/6whpdv6zz/homepage.jpg)
+![](https://s33.postimg.cc/x53uzsm27/pegs.jpg)
 
 `UserIndexContainer + PegIndex`
   * Route: `/#/users/:userId`
@@ -42,7 +42,7 @@
 
 (same view as dashboard, but with different pegs from the redux store)
 
-![](https://s33.postimg.cc/o7cpjnqm7/userindexpegs.jpg)
+![](https://s33.postimg.cc/3r84k61bz/pegsanother.jpg)
 
   * `PegShowContainer` + `PegShow`
     * Route: `/#/pegs/:pegId`
@@ -63,7 +63,7 @@
       * `BoardIndexItem`
       * State: `boards[:id]`, `users[:id]`, `ui`
 
-![](https://s33.postimg.cc/lxol8czin/userindexboard.jpg)
+![](https://s33.postimg.cc/4i0upxvzj/boardindex.jpg)
 
   * `BoardShowContainer` + `BoardShow`
     * Route: `/#/board/:boardId`
@@ -73,13 +73,12 @@
         * `PegShowContainer` + `PegShow`
          * Route: `/#/pegs/:pegId`
            * State: `pegs[:id]`
-      
 
-![](https://s33.postimg.cc/u36n6payn/boardshowpage.jpg)
+ ![](https://s33.postimg.cc/skhol4hv3/peg3rd.jpg)     
 
   * `BoardFormContainer` + `BoardForm`
     * Route: `/#/boards/new`
     * State: `errors.boardForm`
 
-![](https://s33.postimg.cc/zfvhkxtr3/boardcreate.jpg)
+![](https://s33.postimg.cc/7q5c2xktb/boardshow.jpg)
 
