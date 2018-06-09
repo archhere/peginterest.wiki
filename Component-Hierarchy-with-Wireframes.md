@@ -48,6 +48,8 @@
     * Route: `/#/pegs/:pegId`
     * State: `pegs[:id]`, `users[:id]`
 
+![](https://res.cloudinary.com/archhere/image/upload/v1528564179/wiki%20page/Peg_show_edit.jpg)
+
   * `PegFormContainer` + `PegForm`
     * Route: `/#/pegs/new`
     * State: `errors.boardForm`
@@ -74,7 +76,7 @@
          * Route: `/#/pegs/:pegId`
            * State: `pegs[:id]`
 
- ![](https://s33.postimg.cc/skhol4hv3/peg3rd.jpg)     
+![](https://res.cloudinary.com/archhere/image/upload/v1528564689/wiki%20page/boardshow.jpg)    
 
   * `BoardFormContainer` + `BoardForm`
     * Route: `/#/boards/new`
