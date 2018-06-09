@@ -82,5 +82,5 @@
     * Route: `/#/boards/new`
     * State: `errors.boardForm`
 
-![](https://s33.postimg.cc/7q5c2xktb/boardshow.jpg)
+![](https://res.cloudinary.com/archhere/image/upload/v1528568969/wiki%20page/create_updateboardform.jpg)
 
